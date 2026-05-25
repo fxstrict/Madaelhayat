@@ -1,0 +1,1262 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مدى الحياة | صفحات هبوط احترافية تعمل معك مدى الحياة</title>
+<meta name="description" content="صفحات هبوط احترافية سريعة ومهيأة للإعلانات الممولة والتحويل المباشر لواتساب. تصميم عصري يناسب جميع المجالات.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@300;400;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #0ea5e9;
+  --primary-dark: #0369a1;
+  --secondary: #6366f1;
+  --accent: #f59e0b;
+  --gold: #d97706;
+  --dark: #030712;
+  --dark2: #0f172a;
+  --dark3: #1e293b;
+  --surface: #111827;
+  --surface2: #1f2937;
+  --text: #f8fafc;
+  --text-muted: #94a3b8;
+  --border: rgba(148,163,184,0.12);
+  --glow: rgba(14,165,233,0.3);
+  --glow2: rgba(99,102,241,0.3);
+  --wa: #25d366;
+  --gradient: linear-gradient(135deg, #0ea5e9, #6366f1);
+  --gradient2: linear-gradient(135deg, #6366f1, #ec4899);
+  --gradient3: linear-gradient(135deg, #f59e0b, #ef4444);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background: var(--dark);
+  color: var(--text);
+  overflow-x: hidden;
+  line-height: 1.7;
+}
+
+/* ===== SCROLLBAR ===== */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--dark2); }
+::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 3px; }
+
+/* ===== HEADER ===== */
+.header {
+  position: fixed; top: 0; width: 100%; z-index: 1000;
+  background: rgba(3,7,18,0.85);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+  transition: all 0.3s ease;
+}
+.header.scrolled {
+  background: rgba(3,7,18,0.97);
+  box-shadow: 0 4px 30px rgba(14,165,233,0.15);
+}
+.header-inner {
+  max-width: 1280px; margin: 0 auto;
+  padding: 0 24px;
+  display: flex; align-items: center; justify-content: space-between;
+  height: 70px;
+}
+.logo {
+  font-family: 'Tajawal', sans-serif;
+  font-size: 1.6rem; font-weight: 900;
+  background: var(--gradient);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-decoration: none; letter-spacing: -0.5px;
+  position: relative;
+}
+.logo::after {
+  content: '∞';
+  font-size: 0.9rem;
+  background: var(--gradient3);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-right: 6px;
+}
+.nav { display: flex; gap: 32px; }
+.nav a {
+  color: var(--text-muted); text-decoration: none;
+  font-size: 0.9rem; font-weight: 600;
+  transition: color 0.3s; position: relative;
+}
+.nav a::after {
+  content: ''; position: absolute; bottom: -4px; right: 0;
+  width: 0; height: 2px;
+  background: var(--gradient); border-radius: 2px;
+  transition: width 0.3s;
+}
+.nav a:hover { color: var(--text); }
+.nav a:hover::after { width: 100%; }
+.header-btns { display: flex; gap: 12px; align-items: center; }
+.btn-wa-header {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--wa); color: #fff;
+  padding: 10px 20px; border-radius: 50px;
+  text-decoration: none; font-weight: 700; font-size: 0.85rem;
+  transition: all 0.3s;
+  box-shadow: 0 0 20px rgba(37,211,102,0.3);
+}
+.btn-wa-header:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(37,211,102,0.5);
+}
+.btn-wa-header svg { width:18px; height:18px; }
+.menu-toggle { display: none; background: none; border: none; cursor: pointer; flex-direction: column; gap: 5px; }
+.menu-toggle span { display: block; width: 25px; height: 2px; background: var(--text); border-radius: 2px; transition: all 0.3s; }
+
+/* ===== HERO ===== */
+.hero {
+  min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  position: relative; overflow: hidden;
+  padding: 120px 24px 80px;
+}
+.hero-bg {
+  position: absolute; inset: 0; z-index: 0;
+  background: radial-gradient(ellipse 80% 60% at 50% -10%, rgba(14,165,233,0.2) 0%, transparent 60%),
+              radial-gradient(ellipse 60% 50% at 90% 80%, rgba(99,102,241,0.15) 0%, transparent 50%),
+              radial-gradient(ellipse 40% 40% at 10% 90%, rgba(245,158,11,0.1) 0%, transparent 50%);
+}
+.hero-grid {
+  position: absolute; inset: 0;
+  background-image: linear-gradient(rgba(14,165,233,0.05) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(14,165,233,0.05) 1px, transparent 1px);
+  background-size: 60px 60px;
+  animation: gridMove 20s linear infinite;
+}
+@keyframes gridMove { 0% { transform: translateY(0); } 100% { transform: translateY(60px); } }
+
+.hero-orb {
+  position: absolute; border-radius: 50%;
+  filter: blur(80px); animation: orbFloat 8s ease-in-out infinite;
+}
+.hero-orb-1 { width: 500px; height: 500px; background: rgba(14,165,233,0.12); top: -100px; right: -100px; }
+.hero-orb-2 { width: 400px; height: 400px; background: rgba(99,102,241,0.1); bottom: -100px; left: -100px; animation-delay: -4s; }
+@keyframes orbFloat {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(30px, -30px) scale(1.1); }
+}
+
+.hero-content {
+  position: relative; z-index: 1;
+  max-width: 900px; text-align: center; margin: 0 auto;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(14,165,233,0.1); border: 1px solid rgba(14,165,233,0.3);
+  color: var(--primary); padding: 8px 20px; border-radius: 50px;
+  font-size: 0.85rem; font-weight: 700; margin-bottom: 32px;
+  animation: fadeDown 0.6s ease both;
+}
+.hero-badge::before { content: '⚡'; }
+
+.hero-title {
+  font-family: 'Tajawal', sans-serif;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 900; line-height: 1.2;
+  margin-bottom: 24px;
+  animation: fadeUp 0.8s ease 0.2s both;
+}
+.hero-title .highlight {
+  background: var(--gradient);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-title .highlight2 {
+  background: var(--gradient3);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-desc {
+  font-size: 1.15rem; color: var(--text-muted); max-width: 700px;
+  margin: 0 auto 40px; line-height: 1.8;
+  animation: fadeUp 0.8s ease 0.4s both;
+}
+.hero-stats {
+  display: flex; justify-content: center; gap: 48px;
+  margin-bottom: 48px;
+  animation: fadeUp 0.8s ease 0.5s both;
+}
+.hero-stat { text-align: center; }
+.hero-stat-num {
+  font-family: 'Tajawal', sans-serif;
+  font-size: 2.2rem; font-weight: 900;
+  background: var(--gradient);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.hero-stat-label { color: var(--text-muted); font-size: 0.85rem; margin-top: 4px; }
+
+.hero-btns {
+  display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;
+  animation: fadeUp 0.8s ease 0.6s both;
+}
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: var(--gradient);
+  color: #fff; padding: 16px 36px; border-radius: 50px;
+  text-decoration: none; font-weight: 700; font-size: 1rem;
+  transition: all 0.3s;
+  box-shadow: 0 0 30px var(--glow);
+  border: none; cursor: pointer;
+}
+.btn-primary:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 12px 40px var(--glow);
+}
+.btn-secondary {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: transparent;
+  color: var(--text); padding: 16px 36px; border-radius: 50px;
+  text-decoration: none; font-weight: 700; font-size: 1rem;
+  transition: all 0.3s;
+  border: 2px solid var(--border);
+  cursor: pointer;
+}
+.btn-secondary:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  transform: translateY(-3px);
+}
+
+.hero-scroll {
+  position: absolute; bottom: 32px; left: 50%; transform: translateX(-50%);
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  color: var(--text-muted); font-size: 0.8rem;
+  animation: bounce 2s ease-in-out infinite;
+}
+.hero-scroll-line { width: 1px; height: 40px; background: linear-gradient(to bottom, var(--primary), transparent); }
+@keyframes bounce { 0%, 100% { transform: translateX(-50%) translateY(0); } 50% { transform: translateX(-50%) translateY(8px); } }
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+/* ===== SECTION STYLES ===== */
+section { padding: 100px 24px; }
+.container { max-width: 1280px; margin: 0 auto; }
+.section-label {
+  display: inline-flex; align-items: center; gap: 8px;
+  color: var(--primary); font-size: 0.85rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 2px; margin-bottom: 16px;
+}
+.section-label::before { content: ''; display: block; width: 30px; height: 2px; background: var(--gradient); }
+.section-title {
+  font-family: 'Tajawal', sans-serif;
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+  font-weight: 900; margin-bottom: 16px; line-height: 1.3;
+}
+.section-desc { color: var(--text-muted); font-size: 1.05rem; max-width: 600px; }
+
+/* ===== FEATURES ===== */
+.features { background: var(--dark2); }
+.features-header { text-align: center; margin-bottom: 64px; }
+.features-header .section-label, .features-header .section-desc { display: block; margin: 0 auto; }
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+}
+.feature-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px; padding: 32px;
+  transition: all 0.4s;
+  position: relative; overflow: hidden;
+}
+.feature-card::before {
+  content: ''; position: absolute;
+  inset: 0; opacity: 0;
+  background: linear-gradient(135deg, rgba(14,165,233,0.08), rgba(99,102,241,0.08));
+  transition: opacity 0.4s;
+}
+.feature-card:hover { transform: translateY(-8px); border-color: rgba(14,165,233,0.3); }
+.feature-card:hover::before { opacity: 1; }
+.feature-icon {
+  width: 56px; height: 56px; border-radius: 16px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.6rem; margin-bottom: 20px;
+  background: linear-gradient(135deg, rgba(14,165,233,0.15), rgba(99,102,241,0.15));
+}
+.feature-title { font-size: 1.05rem; font-weight: 700; margin-bottom: 10px; }
+.feature-desc { color: var(--text-muted); font-size: 0.9rem; line-height: 1.7; }
+
+/* ===== DESIGNS SECTION ===== */
+.designs { background: var(--dark); }
+.designs-header { text-align: center; margin-bottom: 64px; }
+.designs-filters {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 10px;
+  margin-bottom: 48px;
+}
+.filter-btn {
+  padding: 8px 20px; border-radius: 50px;
+  border: 1px solid var(--border);
+  background: transparent; color: var(--text-muted);
+  font-family: 'Cairo', sans-serif; font-size: 0.85rem; font-weight: 600;
+  cursor: pointer; transition: all 0.3s;
+}
+.filter-btn.active, .filter-btn:hover {
+  background: var(--gradient); border-color: transparent;
+  color: #fff;
+}
+.designs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 28px;
+}
+.design-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 20px; overflow: hidden;
+  transition: all 0.4s;
+  position: relative;
+}
+.design-card:hover { transform: translateY(-10px); box-shadow: 0 20px 60px rgba(14,165,233,0.15); border-color: rgba(14,165,233,0.3); }
+.design-img {
+  height: 200px; position: relative; overflow: hidden;
+  background: linear-gradient(135deg, var(--dark2), var(--surface2));
+  display: flex; align-items: center; justify-content: center;
+}
+.design-img-icon { font-size: 3.5rem; opacity: 0.6; }
+.design-img-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom, transparent 40%, rgba(3,7,18,0.9));
+}
+.design-badge {
+  position: absolute; top: 12px; right: 12px;
+  background: var(--gradient); color: #fff;
+  padding: 4px 12px; border-radius: 50px; font-size: 0.75rem; font-weight: 700;
+}
+.design-body { padding: 24px; }
+.design-category {
+  color: var(--primary); font-size: 0.8rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px;
+}
+.design-name { font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; }
+.design-desc { color: var(--text-muted); font-size: 0.88rem; line-height: 1.6; margin-bottom: 20px; }
+.design-btns { display: flex; gap: 10px; }
+.btn-preview {
+  flex: 1; padding: 10px; border-radius: 10px; border: 1px solid var(--border);
+  background: transparent; color: var(--text-muted);
+  font-family: 'Cairo', sans-serif; font-size: 0.85rem; font-weight: 600;
+  cursor: pointer; transition: all 0.3s; text-decoration: none;
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+}
+.btn-preview:hover { border-color: var(--primary); color: var(--primary); }
+.btn-order {
+  flex: 1; padding: 10px; border-radius: 10px; border: none;
+  background: var(--wa); color: #fff;
+  font-family: 'Cairo', sans-serif; font-size: 0.85rem; font-weight: 700;
+  cursor: pointer; transition: all 0.3s; text-decoration: none;
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+}
+.btn-order:hover { background: #1da851; transform: translateY(-2px); }
+
+.designs-more { text-align: center; margin-top: 48px; }
+
+/* ===== PRICING ===== */
+.pricing { background: var(--dark2); }
+.pricing-header { text-align: center; margin-bottom: 64px; }
+.pricing-card {
+  max-width: 760px; margin: 0 auto;
+  background: var(--surface);
+  border: 2px solid rgba(14,165,233,0.3);
+  border-radius: 30px; padding: 60px;
+  position: relative; overflow: hidden;
+  text-align: center;
+}
+.pricing-card::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 50% -10%, rgba(14,165,233,0.12) 0%, transparent 60%);
+}
+.pricing-badge-top {
+  position: absolute; top: 20px; left: 50%; transform: translateX(-50%);
+  background: var(--gradient3); color: #fff;
+  padding: 6px 24px; border-radius: 50px; font-size: 0.85rem; font-weight: 700;
+  white-space: nowrap;
+  box-shadow: 0 0 20px rgba(245,158,11,0.4);
+}
+.pricing-limited {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(245,158,11,0.1); border: 1px solid rgba(245,158,11,0.3);
+  color: var(--accent); padding: 8px 20px; border-radius: 50px;
+  font-size: 0.85rem; font-weight: 700; margin-bottom: 24px;
+}
+.pricing-title { font-family: 'Tajawal', sans-serif; font-size: 1.8rem; font-weight: 900; margin-bottom: 32px; }
+.pricing-old {
+  color: var(--text-muted); font-size: 1.4rem; font-weight: 700;
+  text-decoration: line-through; margin-bottom: 8px; display: block;
+}
+.pricing-new {
+  font-family: 'Tajawal', sans-serif;
+  font-size: 4.5rem; font-weight: 900;
+  background: var(--gradient3);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+}
+.pricing-currency { font-size: 1.8rem; }
+.pricing-period { display: block; color: var(--text-muted); font-size: 0.9rem; margin-top: 8px; }
+.pricing-features {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;
+  margin: 32px 0 40px;
+}
+.pricing-feat {
+  display: flex; align-items: center; gap: 8px;
+  background: rgba(14,165,233,0.08); border: 1px solid rgba(14,165,233,0.15);
+  padding: 8px 16px; border-radius: 50px; font-size: 0.88rem;
+}
+.pricing-feat::before { content: '✓'; color: var(--primary); font-weight: 900; }
+.countdown-box {
+  display: flex; justify-content: center; gap: 16px; margin-bottom: 40px;
+}
+.countdown-item {
+  background: var(--dark2); border: 1px solid var(--border);
+  border-radius: 16px; padding: 16px 20px; min-width: 80px;
+}
+.countdown-num {
+  font-family: 'Tajawal', sans-serif;
+  font-size: 2rem; font-weight: 900; color: var(--primary);
+  display: block; line-height: 1;
+}
+.countdown-label { font-size: 0.75rem; color: var(--text-muted); margin-top: 6px; display: block; }
+.btn-pricing-wa {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: var(--wa); color: #fff;
+  padding: 18px 48px; border-radius: 50px;
+  text-decoration: none; font-weight: 700; font-size: 1.1rem;
+  transition: all 0.3s;
+  box-shadow: 0 0 40px rgba(37,211,102,0.4);
+}
+.btn-pricing-wa:hover { transform: translateY(-4px); box-shadow: 0 16px 50px rgba(37,211,102,0.6); }
+
+/* ===== PARTNERS ===== */
+.partners { background: var(--dark); }
+.partners-header { text-align: center; margin-bottom: 64px; }
+.partners-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+.partner-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 20px; padding: 28px;
+  transition: all 0.3s; text-align: center;
+}
+.partner-card:hover { transform: translateY(-6px); border-color: rgba(99,102,241,0.3); }
+.partner-icon { font-size: 2.5rem; margin-bottom: 16px; }
+.partner-title { font-size: 1rem; font-weight: 700; margin-bottom: 8px; }
+.partner-desc { color: var(--text-muted); font-size: 0.85rem; }
+
+/* ===== TESTIMONIALS ===== */
+.testimonials { background: var(--dark2); }
+.testimonials-header { text-align: center; margin-bottom: 64px; }
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+.testi-card {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 24px; padding: 32px; position: relative;
+  transition: all 0.3s;
+}
+.testi-card:hover { transform: translateY(-6px); border-color: rgba(14,165,233,0.2); }
+.testi-quote {
+  font-size: 3rem; line-height: 1; color: var(--primary);
+  opacity: 0.3; margin-bottom: 16px;
+}
+.testi-text { color: var(--text-muted); line-height: 1.8; font-size: 0.95rem; margin-bottom: 24px; }
+.testi-stars { color: #f59e0b; font-size: 1rem; margin-bottom: 20px; letter-spacing: 2px; }
+.testi-author { display: flex; align-items: center; gap: 14px; }
+.testi-avatar {
+  width: 52px; height: 52px; border-radius: 50%;
+  background: var(--gradient);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.3rem; font-weight: 700; color: #fff; flex-shrink: 0;
+}
+.testi-name { font-weight: 700; margin-bottom: 2px; }
+.testi-role { color: var(--text-muted); font-size: 0.83rem; }
+
+/* ===== FAQ ===== */
+.faq { background: var(--dark); }
+.faq-header { text-align: center; margin-bottom: 64px; }
+.faq-list { max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+.faq-item {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 16px; overflow: hidden; transition: all 0.3s;
+}
+.faq-item:hover { border-color: rgba(14,165,233,0.2); }
+.faq-question {
+  padding: 22px 28px; cursor: pointer;
+  display: flex; align-items: center; justify-content: space-between;
+  font-weight: 700; font-size: 0.98rem;
+  user-select: none;
+}
+.faq-icon {
+  width: 28px; height: 28px; border-radius: 50%;
+  background: rgba(14,165,233,0.1); border: 1px solid rgba(14,165,233,0.2);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--primary); font-size: 1.2rem; transition: all 0.3s; flex-shrink: 0;
+}
+.faq-item.open .faq-icon { transform: rotate(45deg); background: var(--primary); color: #fff; }
+.faq-answer {
+  max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.3s;
+  padding: 0 28px; color: var(--text-muted); font-size: 0.93rem; line-height: 1.8;
+}
+.faq-item.open .faq-answer { max-height: 200px; padding: 0 28px 22px; }
+
+/* ===== CTA SECTION ===== */
+.cta-section {
+  padding: 100px 24px;
+  background: var(--dark2);
+  text-align: center;
+  position: relative; overflow: hidden;
+}
+.cta-section::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 50% 50%, rgba(14,165,233,0.1) 0%, transparent 60%);
+}
+.cta-inner { position: relative; z-index: 1; max-width: 700px; margin: 0 auto; }
+.cta-title { font-family: 'Tajawal', sans-serif; font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 900; margin-bottom: 20px; }
+.cta-desc { color: var(--text-muted); font-size: 1.05rem; margin-bottom: 40px; }
+
+/* ===== FOOTER ===== */
+.footer {
+  background: var(--dark);
+  border-top: 1px solid var(--border);
+  padding: 60px 24px 30px;
+}
+.footer-inner {
+  max-width: 1280px; margin: 0 auto;
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px;
+  margin-bottom: 48px;
+}
+.footer-brand .logo { font-size: 1.8rem; display: inline-block; margin-bottom: 16px; }
+.footer-desc { color: var(--text-muted); font-size: 0.9rem; line-height: 1.8; margin-bottom: 24px; max-width: 300px; }
+.footer-socials { display: flex; gap: 12px; flex-wrap: wrap; }
+.social-btn {
+  width: 44px; height: 44px; border-radius: 12px;
+  border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--text-muted); text-decoration: none; font-size: 1.1rem;
+  transition: all 0.3s;
+}
+.social-btn:hover { border-color: var(--primary); color: var(--primary); background: rgba(14,165,233,0.08); transform: translateY(-3px); }
+.social-btn.wa:hover { border-color: var(--wa); color: var(--wa); background: rgba(37,211,102,0.08); }
+.footer-col-title { font-weight: 700; margin-bottom: 20px; color: var(--text); }
+.footer-links { display: flex; flex-direction: column; gap: 10px; }
+.footer-links a { color: var(--text-muted); text-decoration: none; font-size: 0.9rem; transition: color 0.3s; }
+.footer-links a:hover { color: var(--primary); }
+.footer-bottom {
+  border-top: 1px solid var(--border);
+  padding-top: 24px; text-align: center;
+  color: var(--text-muted); font-size: 0.85rem;
+}
+.footer-bottom span { color: var(--primary); }
+
+/* ===== FLOATING WHATSAPP ===== */
+.wa-float {
+  position: fixed; bottom: 30px; left: 30px; z-index: 9999;
+  width: 60px; height: 60px; border-radius: 50%;
+  background: var(--wa); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  text-decoration: none; font-size: 1.6rem;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.5);
+  animation: waPulse 2.5s ease-in-out infinite;
+  transition: all 0.3s;
+}
+.wa-float:hover { transform: scale(1.1); }
+.wa-float-ring {
+  position: absolute; inset: -4px; border-radius: 50%;
+  border: 2px solid rgba(37,211,102,0.4);
+  animation: ringExpand 2.5s ease-in-out infinite;
+}
+@keyframes waPulse { 0%, 100% { box-shadow: 0 4px 20px rgba(37,211,102,0.5); } 50% { box-shadow: 0 8px 40px rgba(37,211,102,0.8); } }
+@keyframes ringExpand { 0% { transform: scale(1); opacity: 1; } 100% { transform: scale(1.8); opacity: 0; } }
+
+/* ===== SCROLL REVEAL ===== */
+.reveal { opacity: 0; transform: translateY(40px); transition: all 0.7s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ===== MOBILE ===== */
+@media (max-width: 768px) {
+  .nav { display: none; }
+  .nav.open {
+    display: flex; flex-direction: column;
+    position: absolute; top: 70px; right: 0; left: 0;
+    background: var(--dark); border-bottom: 1px solid var(--border);
+    padding: 24px;
+  }
+  .menu-toggle { display: flex; }
+  .hero-stats { gap: 24px; }
+  .hero-stat-num { font-size: 1.6rem; }
+  .footer-inner { grid-template-columns: 1fr; gap: 32px; }
+  .pricing-card { padding: 40px 24px; }
+  .pricing-new { font-size: 3rem; }
+  .designs-grid { grid-template-columns: 1fr; }
+  section { padding: 70px 20px; }
+  .btn-wa-header span { display: none; }
+  .countdown-item { min-width: 64px; padding: 12px 14px; }
+  .countdown-num { font-size: 1.6rem; }
+}
+@media (max-width: 480px) {
+  .hero-btns { flex-direction: column; align-items: stretch; }
+  .hero-btns a, .hero-btns button { text-align: center; justify-content: center; }
+  .features-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+  <div class="header-inner">
+    <a href="#" class="logo">مدى الحياة</a>
+    <nav class="nav" id="nav">
+      <a href="#features">المميزات</a>
+      <a href="#designs">التصميمات</a>
+      <a href="#pricing">الأسعار</a>
+      <a href="#testimonials">آراء العملاء</a>
+      <a href="#faq">الأسئلة الشائعة</a>
+    </nav>
+    <div class="header-btns">
+      <a href="https://wa.me/201068028580?text=مرحبًا،%20أريد%20الاستفسار%20عن%20خدماتكم" class="btn-wa-header" target="_blank">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <span>تواصل معنا</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="قائمة">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-orb hero-orb-1"></div>
+  <div class="hero-orb hero-orb-2"></div>
+  <div class="hero-content">
+    <div class="hero-badge">صفحات هبوط احترافية تعمل معك مدى الحياة</div>
+    <h1 class="hero-title">
+      حوّل زوارك إلى عملاء مع<br>
+      <span class="highlight">صفحات هبوط احترافية</span><br>
+      <span class="highlight2">مدى الحياة ∞</span>
+    </h1>
+    <p class="hero-desc">
+      نصمم لك صفحات هبوط خارقة السرعة، متوافقة مع جميع الأجهزة، مهيأة لدعم الإعلانات الممولة وتحويل كل زيارة إلى عميل حقيقي عبر واتساب مباشرة.
+      <br><strong>استثمر مرة واحدة – واحصد النتائج مدى الحياة.</strong>
+    </p>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <div class="hero-stat-num">+500</div>
+        <div class="hero-stat-label">صفحة هبوط منجزة</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">98%</div>
+        <div class="hero-stat-label">نسبة رضا العملاء</div>
+      </div>
+      <div class="hero-stat">
+        <div class="hero-stat-num">3x</div>
+        <div class="hero-stat-label">زيادة في التحويلات</div>
+      </div>
+    </div>
+    <div class="hero-btns">
+      <a href="https://wa.me/201068028580?text=مرحبًا،%20أريد%20طلب%20صفحة%20هبوط%20احترافية" class="btn-primary" target="_blank">
+        ⚡ اطلب صفحتك الآن
+      </a>
+      <a href="#designs" class="btn-secondary">
+        👁 شاهد التصميمات
+      </a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="hero-scroll-line"></div>
+    <span>اسحب للأسفل</span>
+  </div>
+</section>
+
+<!-- ===== FEATURES ===== -->
+<section class="features" id="features">
+  <div class="container">
+    <div class="features-header reveal">
+      <span class="section-label">لماذا مدى الحياة؟</span>
+      <h2 class="section-title">كل ما تحتاجه في صفحة هبوط <span style="background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">واحدة</span></h2>
+      <p class="section-desc">نجمع لك السرعة والجمال والتحويل في تجربة تصميم لا مثيل لها</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal">
+        <div class="feature-icon">⚡</div>
+        <h3 class="feature-title">سرعة تحميل فائقة</h3>
+        <p class="feature-desc">صفحاتنا تُحمَّل في أقل من ثانيتين — بدون مكتبات ثقيلة، كود نظيف خفيف يضمن أعلى نقاط Core Web Vitals.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">📱</div>
+        <h3 class="feature-title">تصميم متوافق 100%</h3>
+        <p class="feature-desc">مثالي على جميع الشاشات — موبايل، تابلت، لابتوب، شاشات 4K. لا توجد أي مشكلة في العرض أبدًا.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">💬</div>
+        <h3 class="feature-title">ربط مباشر بالواتساب</h3>
+        <p class="feature-desc">كل زر يوجّه العميل مباشرة لرقمك عبر واتساب برسالة تلقائية جاهزة — تحويل فوري بدون تعقيد.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">📈</div>
+        <h3 class="feature-title">تحسين معدل التحويل</h3>
+        <p class="feature-desc">تصميم مدروس علميًا يدفع الزائر لاتخاذ قرار الشراء — CTA واضحة، urgency حقيقية، ثقة فورية.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🎨</div>
+        <h3 class="feature-title">تصميم عصري فاخر</h3>
+        <p class="feature-desc">هوية بصرية احترافية تعكس قيمة علامتك التجارية وتفرقك عن منافسيك من أول ثانية.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🎯</div>
+        <h3 class="feature-title">مهيأة للإعلانات</h3>
+        <p class="feature-desc">صفحات مُعدّة خصيصًا لحملات فيسبوك وجوجل وتيك توك — تضمن أعلى Quality Score وأقل تكلفة للنقرة.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🛠</div>
+        <h3 class="feature-title">دعم فني مستمر</h3>
+        <p class="feature-desc">فريق دعم متاح على مدار الساعة لأي تعديل أو استفسار — نحن معك بعد التسليم وليس قبله فقط.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">🌐</div>
+        <h3 class="feature-title">تركيب مجاني + صب دومين</h3>
+        <p class="feature-desc">نركّب لك الصفحة كاملة على صب دومين مجاني وندير كل التفاصيل التقنية — أنت فقط تستلم وتبيع.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">✏️</div>
+        <h3 class="feature-title">تعديل سهل في أي وقت</h3>
+        <p class="feature-desc">تغيير الأسعار، الصور، النصوص، الألوان — كل شيء قابل للتعديل بسهولة وسرعة فائقة.</p>
+      </div>
+      <div class="feature-card reveal">
+        <div class="feature-icon">✅</div>
+        <h3 class="feature-title">متوافق مع Blogger</h3>
+        <p class="feature-desc">صفحاتنا تعمل بشكل مثالي داخل منصة Blogger بدون أي مشاكل تقنية — استضافة مجانية وموثوقة.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DESIGNS ===== -->
+<section class="designs" id="designs">
+  <div class="container">
+    <div class="designs-header reveal">
+      <span class="section-label">تصميماتنا الجاهزة</span>
+      <h2 class="section-title">أكثر من <span style="background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">50 تصميم</span> لكل المجالات</h2>
+      <p class="section-desc">اختر مجالك وانطلق فورًا — كل صفحة جاهزة للتخصيص وتحقيق المبيعات</p>
+    </div>
+    <div class="designs-filters reveal" id="filters">
+      <button class="filter-btn active" data-filter="all">الكل</button>
+      <button class="filter-btn" data-filter="medical">طبي وصحي</button>
+      <button class="filter-btn" data-filter="tech">تقني وتكنولوجيا</button>
+      <button class="filter-btn" data-filter="services">خدمات</button>
+      <button class="filter-btn" data-filter="ecommerce">تجارة إلكترونية</button>
+      <button class="filter-btn" data-filter="real-estate">عقارات</button>
+      <button class="filter-btn" data-filter="education">تعليم</button>
+    </div>
+    <div class="designs-grid" id="designsGrid">
+    </div>
+    <div class="designs-more reveal">
+      <a href="https://wa.me/201068028580?text=مرحبًا،%20أريد%20مشاهدة%20المزيد%20من%20التصميمات" class="btn-primary" target="_blank">
+        شاهد المزيد من التصميمات ←
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRICING ===== -->
+<section class="pricing" id="pricing">
+  <div class="container">
+    <div class="pricing-header reveal">
+      <span class="section-label">الأسعار</span>
+      <h2 class="section-title">عرض <span style="background:var(--gradient3);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">لا يتكرر</span></h2>
+      <p class="section-desc">استثمر مرة واحدة في صفحة تعمل معك وتحقق لك نتائج مستمرة</p>
+    </div>
+    <div class="pricing-card reveal">
+      <div class="pricing-badge-top">🎉 خصم عيد الأضحى 20% — لفترة محدودة</div>
+      <div class="pricing-limited">🔥 عرض محدود — الكميات محدودة</div>
+      <h3 class="pricing-title">صفحة هبوط احترافية كاملة</h3>
+      <div class="pricing-old">1250 جنيه</div>
+      <div class="pricing-new"><span class="pricing-currency">1000</span></div>
+      <span class="pricing-period">جنيه فقط — دفع مرة واحدة</span>
+      <div class="pricing-features">
+        <div class="pricing-feat">تصميم احترافي فاخر</div>
+        <div class="pricing-feat">تركيب كامل مجاني</div>
+        <div class="pricing-feat">صب دومين مجاني</div>
+        <div class="pricing-feat">ربط واتساب</div>
+        <div class="pricing-feat">دعم فني</div>
+        <div class="pricing-feat">تحسين سرعة التحميل</div>
+        <div class="pricing-feat">تحسين التحويلات</div>
+        <div class="pricing-feat">متوافق مع الموبايل 100%</div>
+        <div class="pricing-feat">تعديل مجاني خلال 30 يوم</div>
+        <div class="pricing-feat">جاهز للإعلانات الممولة</div>
+      </div>
+      <div class="countdown-box">
+        <div class="countdown-item">
+          <span class="countdown-num" id="cdHours">23</span>
+          <span class="countdown-label">ساعة</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="cdMins">59</span>
+          <span class="countdown-label">دقيقة</span>
+        </div>
+        <div class="countdown-item">
+          <span class="countdown-num" id="cdSecs">00</span>
+          <span class="countdown-label">ثانية</span>
+        </div>
+      </div>
+      <a href="https://wa.me/201068028580?text=مرحبًا،%20أريد%20الاستفادة%20من%20عرض%20الـ1000%20جنيه%20الخاص%20بصفحة%20الهبوط" class="btn-pricing-wa" target="_blank">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        احجز عرضك الآن عبر واتساب
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PARTNERS ===== -->
+<section class="partners" id="partners">
+  <div class="container">
+    <div class="partners-header reveal">
+      <span class="section-label">خدمات الشركاء</span>
+      <h2 class="section-title">خدمات تكمّل <span style="background:var(--gradient2);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">نجاحك الرقمي</span></h2>
+      <p class="section-desc">شركاؤنا يقدمون كل ما تحتاجه لبناء حضور رقمي قوي ومتكامل</p>
+    </div>
+    <div class="partners-grid">
+      <div class="partner-card reveal">
+        <div class="partner-icon">📢</div>
+        <h3 class="partner-title">إدارة الإعلانات الممولة</h3>
+        <p class="partner-desc">حملات فيسبوك وجوجل وتيك توك بأعلى عائد استثمار مع أقل تكلفة ممكنة</p>
+      </div>
+      <div class="partner-card reveal">
+        <div class="partner-icon">🎨</div>
+        <h3 class="partner-title">تصميم الهوية والشعار</h3>
+        <p class="partner-desc">لوجوهات احترافية وهوية بصرية كاملة تعكس روح علامتك التجارية</p>
+      </div>
+      <div class="partner-card reveal">
+        <div class="partner-icon">🎬</div>
+        <h3 class="partner-title">موشن جرافيك ومونتاج</h3>
+        <p class="partner-desc">فيديوهات إعلانية جذابة وريلز احترافي يرفع تفاعل حساباتك</p>
+      </div>
+      <div class="partner-card reveal">
+        <div class="partner-icon">🌐</div>
+        <h3 class="partner-title">استضافة المواقع</h3>
+        <p class="partner-desc">استضافة سريعة وآمنة بدون انقطاع مع دعم فني متكامل</p>
+      </div>
+      <div class="partner-card reveal">
+        <div class="partner-icon">🔍</div>
+        <h3 class="partner-title">تحسين محركات البحث SEO</h3>
+        <p class="partner-desc">ظهور في نتائج جوجل الأولى وزيادة الزيارات العضوية المجانية</p>
+      </div>
+      <div class="partner-card reveal">
+        <div class="partner-icon">✍️</div>
+        <h3 class="partner-title">كتابة المحتوى التسويقي</h3>
+        <p class="partner-desc">محتوى إبداعي وسيوكاملة يجذب الجمهور ويحوّله لعملاء</p>
+      </div>
+      <div class="partner-card reveal">
+        <div class="partner-icon">📱</div>
+        <h3 class="partner-title">إدارة السوشيال ميديا</h3>
+        <p class="partner-desc">إدارة احترافية لصفحاتك على فيسبوك وإنستجرام وتيك توك</p>
+      </div>
+      <div class="partner-card reveal">
+        <div class="partner-icon">📊</div>
+        <h3 class="partner-title">تحليل وتقارير الأداء</h3>
+        <p class="partner-desc">تقارير تفصيلية شهرية تُظهر أداء صفحاتك وتحسينات مستمرة</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="testimonials-header reveal">
+      <span class="section-label">آراء عملائنا</span>
+      <h2 class="section-title">ماذا قال <span style="background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">عملاؤنا</span> عنا؟</h2>
+      <p class="section-desc">نتائج حقيقية من عملاء حقيقيين وثقوا بـ مدى الحياة</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testi-card reveal">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">من أول يوم تركيب الصفحة بدأت تجيني طلبات واتساب غير متوقفة. صفحة متوافقة مع الموبايل وسرعة تحميل مذهلة. الصراحة أفضل استثمار في مشواري.</p>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-author">
+          <div class="testi-avatar">أ</div>
+          <div>
+            <div class="testi-name">أحمد السيد</div>
+            <div class="testi-role">صاحب مركز صيانة أجهزة منزلية</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">كنت بصرف على إعلانات كتير وماكنتش بجيب نتايج. لما عملت صفحة هبوط مع مدى الحياة، ضاعف عدد العملاء في أول أسبوع. الصفحة بتشتغل وانا نايم!</p>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-author">
+          <div class="testi-avatar">م</div>
+          <div>
+            <div class="testi-name">محمد عبدالرحمن</div>
+            <div class="testi-role">مدير تسويق — شركة عقارية</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">فريق محترف جدًا ومحترم. التصليم في وقته والتصميم أحلى من اللي تخيلته. الدعم الفني رد عليا في دقيقتين وحل المشكلة. ربنا يوفقهم!</p>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-author">
+          <div class="testi-avatar">س</div>
+          <div>
+            <div class="testi-name">سارة الغامدي</div>
+            <div class="testi-role">أخصائية تجميل — صالون فاخر</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">خليتني أبدو كشركة عالمية حقيقية بسعر بسيط جدًا. العملاء اللي بيجوا من الإعلان بيطلبوا الخدمة مباشرة بدون تردد لأن الصفحة بتعطي ثقة فورية.</p>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-author">
+          <div class="testi-avatar">ك</div>
+          <div>
+            <div class="testi-name">كريم مصطفى</div>
+            <div class="testi-role">مدرب لياقة بدنية — أونلاين</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">طلبت صفحة لعيادتي وجاتني في يومين بالظبط. التصميم طبي واحترافي جدًا وكل المرضى بيقولوا إن الموقع محترف. شكرًا مدى الحياة!</p>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-author">
+          <div class="testi-avatar">د</div>
+          <div>
+            <div class="testi-name">د. نورهان إبراهيم</div>
+            <div class="testi-role">طبيبة أسنان</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card reveal">
+        <div class="testi-quote">"</div>
+        <p class="testi-text">أنا عندي متجر ملابس وكنت محتاج صفحة تجيب مبيعات. الصفحة اللي صمموهالي حولت 40% من الزوار لطلبات فعلية. ده رقم خيالي مكنتش أتوقعه!</p>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-author">
+          <div class="testi-avatar">ي</div>
+          <div>
+            <div class="testi-name">يوسف الشريف</div>
+            <div class="testi-role">صاحب متجر ملابس أونلاين</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="faq-header reveal">
+      <span class="section-label">الأسئلة الشائعة</span>
+      <h2 class="section-title">كل ما تريد <span style="background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">معرفته</span></h2>
+      <p class="section-desc">إجابات واضحة لكل تساؤلاتك قبل اتخاذ القرار</p>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>كم المدة الزمنية لتنفيذ الصفحة؟</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">يتم تسليم الصفحة خلال 24 إلى 72 ساعة من تأكيد الطلب — وفي حالة الطلبات العاجلة يمكن التنفيذ في نفس اليوم بسعر إضافي بسيط.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>كيف أطلب الصفحة؟</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">ببساطة تتواصل معنا عبر واتساب، تخبرنا بمجالك ومتطلباتك، ونرسل لك عرضًا مفصلًا. بعد الموافقة نبدأ التنفيذ فورًا.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>هل يمكنني طلب تعديلات بعد التسليم؟</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">نعم، تحصل على تعديل مجاني واحد شامل خلال 30 يومًا من التسليم. بعدها التعديلات البسيطة مجانية والكبيرة بتكلفة رمزية جدًا.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>أين تستضاف الصفحة؟</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">نستضيف الصفحة على منصة Blogger المجانية من Google مع صب دومين احترافي — ضمان اشتغال مستمر مع بطء زهير وأمان عالي.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>هل الصفحة تعمل على الموبايل بشكل مثالي؟</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">بالتأكيد — جميع صفحاتنا مصممة بمبدأ Mobile-First. تعمل على كل أحجام الشاشات من أصغر موبايل حتى أكبر شاشة.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>هل الصفحة مهيأة للإعلانات الممولة؟</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">نعم بالكامل. صفحاتنا تحتوي على Pixel جاهز للتركيب، وتحميل سريع لرفع Quality Score، وتصميم يقلل تكلفة النقرة CPC.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>كيف يتم توجيه العملاء للواتساب؟</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">كل أزرار الطلب في الصفحة تفتح محادثة واتساب مباشرة برسالة تلقائية جاهزة مخصصة لمجالك — العميل يضغط ويتواصل فورًا.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>هل يوجد دعم فني بعد التسليم؟</span>
+          <div class="faq-icon">+</div>
+        </div>
+        <div class="faq-answer">طبعًا! فريق الدعم متاح 7 أيام في الأسبوع. أي مشكلة تقنية يتم حلها في أسرع وقت ممكن بدون تعقيد.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta-section">
+  <div class="cta-inner reveal">
+    <h2 class="cta-title">جاهز تبدأ تحوّل <span style="background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">زوارك لعملاء</span>؟</h2>
+    <p class="cta-desc">انضم لمئات العملاء الراضين واحصل على صفحة هبوط احترافية تعمل معك مدى الحياة ∞</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+      <a href="https://wa.me/201068028580?text=مرحبًا،%20أريد%20طلب%20صفحة%20هبوط%20احترافية%20الآن" class="btn-primary" target="_blank">
+        ⚡ اطلب صفحتك الآن — 1000 جنيه فقط
+      </a>
+      <a href="https://wa.me/201068028580?text=مرحبًا،%20أريد%20الاستفسار%20عن%20خدماتكم" class="btn-secondary" target="_blank">
+        💬 تحدث مع خبير مجانًا
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">مدى الحياة</a>
+        <p class="footer-desc">نصمم صفحات هبوط احترافية تعمل معك وتحقق نتائج مستمرة. سرعة – احتراف – تحويل مباشر.</p>
+        <div class="footer-socials">
+          <a href="https://wa.me/201068028580" class="social-btn wa" target="_blank" title="واتساب">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+          <a href="#" class="social-btn" title="فيسبوك">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="#" class="social-btn" title="إنستجرام">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="#" class="social-btn" title="تيك توك">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+          </a>
+          <a href="#" class="social-btn" title="يوتيوب">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-col-title">روابط سريعة</h4>
+        <div class="footer-links">
+          <a href="#home">الرئيسية</a>
+          <a href="#features">المميزات</a>
+          <a href="#designs">التصميمات</a>
+          <a href="#pricing">الأسعار</a>
+          <a href="#faq">الأسئلة الشائعة</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-col-title">خدماتنا</h4>
+        <div class="footer-links">
+          <a href="#">صفحات هبوط</a>
+          <a href="#">مواقع شركات</a>
+          <a href="#">متاجر إلكترونية</a>
+          <a href="#">صفحات إعلانات</a>
+          <a href="#">تحسين تحويلات</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-col-title">تواصل معنا</h4>
+        <div class="footer-links">
+          <a href="https://wa.me/201068028580" target="_blank">واتساب: 01068028580</a>
+          <a href="#">الدعم الفني</a>
+          <a href="#">سياسة الخصوصية</a>
+          <a href="#">شروط الاستخدام</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 <span>مدى الحياة</span> — جميع الحقوق محفوظة | صفحتك تعمل معك <span>مدى الحياة ∞</span></p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== FLOATING WHATSAPP ===== -->
+<a href="https://wa.me/201068028580?text=مرحبًا،%20أريد%20الاستفسار%20عن%20خدماتكم" class="wa-float" target="_blank" title="تحدث معنا على واتساب">
+  <div class="wa-float-ring"></div>
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script>
+// ===== DESIGNS DATA =====
+const designs = [
+  { id:1, name:'عيادة طبية', cat:'medical', icon:'🏥', category:'طبي وصحي', desc:'صفحة هبوط متكاملة للعيادات الطبية مع نظام الحجز وربط واتساب مباشر' },
+  { id:2, name:'عيادة الأسنان', cat:'medical', icon:'🦷', category:'طبي وصحي', desc:'تصميم احترافي لعيادات الأسنان يبرز خدماتك ويحول المرضى بسرعة' },
+  { id:3, name:'مركز تجميل وسبا', cat:'medical', icon:'💆', category:'طبي وصحي', desc:'صفحة فاخرة لمراكز التجميل تعكس الرقي وتجذب العميلات المميزات' },
+  { id:4, name:'صيدلية', cat:'medical', icon:'💊', category:'طبي وصحي', desc:'صفحة منظمة للصيدليات تعرض الخدمات والمنتجات بشكل واضح' },
+  { id:5, name:'كاميرات مراقبة', cat:'tech', icon:'📷', category:'تقني', desc:'صفحة متخصصة لشركات المراقبة الأمنية مع عروض الأسعار' },
+  { id:6, name:'أنظمة الحريق', cat:'tech', icon:'🔥', category:'تقني', desc:'صفحة احترافية لشركات أنظمة إطفاء الحريق والسلامة' },
+  { id:7, name:'شبكات الإنترنت', cat:'tech', icon:'🌐', category:'تقني', desc:'صفحة مميزة لمزودي الإنترنت ومنافذ الشبكات' },
+  { id:8, name:'تطبيقات الجوال', cat:'tech', icon:'📲', category:'تقني', desc:'Landing Page احترافية لتسويق تطبيقات الجوال وزيادة التحميلات' },
+  { id:9, name:'خدمات الذكاء الاصطناعي', cat:'tech', icon:'🤖', category:'تقني', desc:'صفحة عصرية لشركات وخدمات الذكاء الاصطناعي والتقنية المتقدمة' },
+  { id:10, name:'شركة مقاولات', cat:'services', icon:'🏗️', category:'خدمات', desc:'صفحة متكاملة لشركات المقاولات والبناء مع معرض الأعمال' },
+  { id:11, name:'شركة تشطيبات', cat:'services', icon:'🪟', category:'خدمات', desc:'عرض احترافي لمشاريع التشطيبات والديكور الداخلي' },
+  { id:12, name:'خدمات تنظيف', cat:'services', icon:'🧹', category:'خدمات', desc:'صفحة فعالة لشركات النظافة والتعقيم مع عروض الباقات' },
+  { id:13, name:'صيانة تكييف', cat:'services', icon:'❄️', category:'خدمات', desc:'صفحة جاهزة لصيانة التكييفات تستقطب الطلبات طوال العام' },
+  { id:14, name:'صيانة أجهزة منزلية', cat:'services', icon:'🔧', category:'خدمات', desc:'صفحة شاملة لصيانة جميع الأجهزة المنزلية' },
+  { id:15, name:'خدمات نقل', cat:'services', icon:'🚛', category:'خدمات', desc:'صفحة احترافية لشركات النقل والشحن الداخلي' },
+  { id:16, name:'خدمات تصوير', cat:'services', icon:'📸', category:'خدمات', desc:'صفحة فاخرة لمصورين الأفراح والمناسبات' },
+  { id:17, name:'شركة شحن', cat:'services', icon:'📦', category:'خدمات', desc:'صفحة متكاملة لشركات الشحن والتوصيل السريع' },
+  { id:18, name:'فلاتر المياه', cat:'services', icon:'💧', category:'خدمات', desc:'صفحة جذابة لبيع وتركيب فلاتر وأنظمة تحلية المياه' },
+  { id:19, name:'عقارات', cat:'real-estate', icon:'🏙️', category:'عقارات', desc:'صفحة احترافية للتسويق العقاري مع معرض مشاريع مميز' },
+  { id:20, name:'تسويق عقاري', cat:'real-estate', icon:'🏠', category:'عقارات', desc:'صفحة تحويل متخصصة للوسطاء العقاريين ووكلاء البيع' },
+  { id:21, name:'سيارات', cat:'real-estate', icon:'🚗', category:'سيارات', desc:'صفحة لمعارض السيارات وبيع السيارات المستعملة والجديدة' },
+  { id:22, name:'كورسات تعليمية', cat:'education', icon:'📚', category:'تعليم', desc:'صفحة Landing Page قوية لبيع الكورسات والدورات التعليمية' },
+  { id:23, name:'مدرب لياقة', cat:'education', icon:'💪', category:'تعليم', desc:'صفحة شخصية احترافية للمدربين وتسويق برامج اللياقة' },
+  { id:24, name:'شركة سياحة', cat:'services', icon:'✈️', category:'خدمات', desc:'صفحة فاخرة لشركات السياحة والسفر مع عروض الرحلات' },
+  { id:25, name:'مطعم أو كافيه', cat:'ecommerce', icon:'☕', category:'تجارة', desc:'صفحة شهية للمطاعم والكافيهات مع قائمة الطعام وخاصية التوصيل' },
+  { id:26, name:'متجر ملابس', cat:'ecommerce', icon:'👗', category:'تجارة', desc:'صفحة أنيقة لمتاجر الملابس والأزياء تعرض المنتجات باحتراف' },
+  { id:27, name:'منتجات تجميل', cat:'ecommerce', icon:'💄', category:'تجارة', desc:'صفحة فاخرة لبيع منتجات الجمال والعناية بالبشرة والشعر' },
+  { id:28, name:'عطور وإكسسوارات', cat:'ecommerce', icon:'🌹', category:'تجارة', desc:'صفحة راقية لبيع العطور والإكسسوارات والمجوهرات' },
+  { id:29, name:'Drop Shipping', cat:'ecommerce', icon:'📦', category:'تجارة', desc:'صفحة هبوط متخصصة في الدروب شيبينج لزيادة المبيعات' },
+  { id:30, name:'أثاث وديكور', cat:'ecommerce', icon:'🛋️', category:'تجارة', desc:'صفحة راقية لمحلات الأثاث والديكور الداخلي' },
+  { id:31, name:'محاماة', cat:'services', icon:'⚖️', category:'خدمات', desc:'صفحة هادئة واحترافية لمكاتب المحاماة والاستشارات القانونية' },
+  { id:32, name:'محاسبة قانونية', cat:'services', icon:'📊', category:'خدمات', desc:'صفحة متخصصة للمحاسبين القانونيين ومكاتب الضرائب' },
+  { id:33, name:'جيم وصالة رياضية', cat:'education', icon:'🏋️', category:'تعليم', desc:'صفحة تسويقية جذابة للجيم والصالات الرياضية' },
+  { id:34, name:'مكاتب هندسية', cat:'services', icon:'📐', category:'خدمات', desc:'صفحة متخصصة للمكاتب الهندسية والاستشارات المعمارية' },
+  { id:35, name:'إدارة السوشيال ميديا', cat:'tech', icon:'📱', category:'تقني', desc:'صفحة لبيع خدمات إدارة السوشيال ميديا وإنشاء المحتوى' },
+  { id:36, name:'حفلات الزفاف', cat:'services', icon:'💒', category:'خدمات', desc:'صفحة رومانسية احترافية لتنظيم حفلات الزفاف والمناسبات' },
+];
+
+// ===== RENDER DESIGNS =====
+function renderDesigns(filter = 'all') {
+  const grid = document.getElementById('designsGrid');
+  const filtered = filter === 'all' ? designs : designs.filter(d => d.cat === filter);
+  grid.innerHTML = filtered.map(d => `
+    <div class="design-card reveal" style="animation-delay:${Math.random()*0.3}s">
+      <div class="design-img" style="background:linear-gradient(135deg,hsl(${(d.id*37)%360},40%,10%),hsl(${(d.id*37+60)%360},30%,15%))">
+        <div class="design-img-icon">${d.icon}</div>
+        <div class="design-img-overlay"></div>
+        <div class="design-badge">${d.category}</div>
+      </div>
+      <div class="design-body">
+        <div class="design-category">${d.category}</div>
+        <h3 class="design-name">صفحة ${d.name}</h3>
+        <p class="design-desc">${d.desc}</p>
+        <div class="design-btns">
+          <a href="#" class="btn-preview" onclick="return false">👁 معاينة</a>
+          <a href="https://wa.me/201068028580?text=مرحبًا،%20أريد%20طلب%20صفحة%20الهبوط%20الخاصة%20بـ%20${encodeURIComponent(d.name)}" class="btn-order" target="_blank">
+            💬 اطلب الآن
+          </a>
+        </div>
+      </div>
+    </div>
+  `).join('');
+  observeReveal();
+}
+
+// ===== FILTERS =====
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderDesigns(btn.dataset.filter);
+  });
+});
+
+// ===== SCROLL REVEAL =====
+function observeReveal() {
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal:not(.visible)').forEach(el => observer.observe(el));
+}
+
+// ===== HEADER SCROLL =====
+window.addEventListener('scroll', () => {
+  const h = document.getElementById('header');
+  h.classList.toggle('scrolled', window.scrollY > 50);
+});
+
+// ===== MOBILE MENU =====
+document.getElementById('menuToggle').addEventListener('click', () => {
+  document.getElementById('nav').classList.toggle('open');
+});
+document.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', () => document.getElementById('nav').classList.remove('open')));
+
+// ===== FAQ =====
+document.querySelectorAll('.faq-question').forEach(q => {
+  q.addEventListener('click', () => {
+    const item = q.parentElement;
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!wasOpen) item.classList.add('open');
+  });
+});
+
+// ===== COUNTDOWN =====
+function startCountdown() {
+  const stored = localStorage.getItem('madaCountdown');
+  let end = stored ? new Date(stored) : null;
+  if (!end || end < new Date()) {
+    end = new Date(new Date().getTime() + 23*3600*1000 + 59*60*1000 + 59*1000);
+    try { localStorage.setItem('madaCountdown', end.toISOString()); } catch(e){}
+  }
+  function update() {
+    const diff = end - new Date();
+    if (diff <= 0) { document.getElementById('cdHours').textContent = '00'; document.getElementById('cdMins').textContent = '00'; document.getElementById('cdSecs').textContent = '00'; return; }
+    const h = Math.floor(diff/3600000);
+    const m = Math.floor((diff%3600000)/60000);
+    const s = Math.floor((diff%60000)/1000);
+    document.getElementById('cdHours').textContent = String(h).padStart(2,'0');
+    document.getElementById('cdMins').textContent = String(m).padStart(2,'0');
+    document.getElementById('cdSecs').textContent = String(s).padStart(2,'0');
+  }
+  update(); setInterval(update, 1000);
+}
+
+// ===== SMOOTH SCROLL =====
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const target = document.querySelector(a.getAttribute('href'));
+    if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+  });
+});
+
+// ===== INIT =====
+renderDesigns();
+startCountdown();
+observeReveal();
+</script>
+</body>
+</html>
